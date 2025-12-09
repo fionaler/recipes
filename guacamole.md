@@ -1,6 +1,6 @@
 # Guacamole
 * avocado(1.35)
-* lemon (0.64)
+* lime
 * salt(0.01)
 ## Ingredients
 ## Instructions
